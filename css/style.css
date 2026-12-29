@@ -114,7 +114,7 @@ img { max-width: 100%; display: block; }
 .hero-stats { display: flex; gap: 2.5rem; margin-top: 3rem; }
 .stat strong { display: block; font-family: 'Playfair Display', serif; font-size: 2rem; color: var(--brand-dark); }
 .stat span { font-size: 0.85rem; color: var(--ink-soft); }
-.hero-card { position: relative; background: var(--card); border-radius: var(--radius); padding: 1.6rem; box-shadow: var(--shadow); max-width: 460px; }
+.hero-card { position: relative; background: var(--card); border-radius: var(--radius); padding: 0.7rem; box-shadow: var(--shadow); max-width: 460px; }
 .hero-figure { position: relative; border-radius: 10px; overflow: hidden; }
 .hero-figure img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; }
 
